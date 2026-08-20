@@ -19,5 +19,5 @@ u_int16_t Fries(u_int16_t *GH_pfle)
     return *MA + sizeof(*GH_pfle);
 }
 
-//  My "best" projects are at at our group, PoTiwi
+//  My "best" projects are at our group, PoTiwi
 //  https://github.com/PoTiwi
