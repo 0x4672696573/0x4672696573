@@ -12,9 +12,12 @@
 // HTML
 // CSS
 
-// im a bus error, pretty cool right?
+//  im a bus error, pretty cool right?  //
 u_int16_t Fries(u_int16_t *GH_pfle)
 {
     volatile u_int16_t* MA = (volatile u_int16_t*)0x4672696573;
     return *MA + sizeof(*GH_pfle);
 }
+
+//  My "best" projects are at at our group, PoTiwi
+//  https://github.com/PoTiwi
